@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аналізатор експорту Telegram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Telegram Export Analyzer</h1>
+
+    <div class="controls">
+        <input type="file" id="fileInput" accept=".json">
+        <input type="date" id="dateInput" disabled>
+        <button id="searchBtn" disabled>Знайти повідомлення</button>
+    </div>
+
+    <div id="loader">Файл аналізується, зачекайте...</div>
+    <div id="results">
+        <p class="no-results">Завантажте файл result.json для початку роботи.</p>
+    </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
